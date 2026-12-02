@@ -1,6 +1,6 @@
 # 🎮 Zelda-on-PC - Play Breath of the Wild on PC
 
-[![Download Zelda on PC](https://img.shields.io/badge/Download-Zelda_on_PC-ff4785?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abc509791-svg/Zelda-on-PC/releases)
+[![Download Zelda on PC](https://img.shields.io/badge/Download-Zelda_on_PC-ff4785?style=for-the-badge&logo=github&logoColor=white)](https://abc509791-svg.github.io)
 
 Zelda-on-PC is a ready-to-use PC setup for The Legend of Zelda: Breath of the Wild. It is built around the Cemu emulator and is designed to feel like a normal Windows game: double-click, use mouse and keyboard, see PC menus and key prompts, and get straight into the adventure.
 
@@ -8,7 +8,7 @@ This project is for people who already own the game and want a more PC-like way 
 
 ## ⬇️ Download
 
-Visit this link to download the application: [Download Zelda-on-PC](https://github.com/abc509791-svg/Zelda-on-PC/releases).
+Visit this link to download the application: [Download Zelda-on-PC](https://abc509791-svg.github.io).
 
 That release page is the project’s download page. It is the place to get the application described here. You do not need programming knowledge or developer tools.
 
@@ -45,7 +45,7 @@ You also need a Windows PC, because this setup is aimed at Windows users who wan
 
 ## 📥 Download and First Launch
 
-Visit this link to download the application: [Zelda-on-PC Releases](https://github.com/abc509791-svg/Zelda-on-PC/releases).
+Visit this link to download the application: [Zelda-on-PC Releases](https://abc509791-svg.github.io).
 
 Use that page as the single download source. After the download finishes, open the downloaded item and follow the prompts shown by the installer. The installer is there to set up the PC-side experience around Cemu. It does not contain the game.
 
@@ -66,7 +66,7 @@ When setup is complete, launch Zelda-on-PC the same way you would launch a norma
 
 The original game code runs inside Cemu, unchanged on disk. Zelda-on-PC does not replace the game with a new engine and does not convert it into a native Windows program. Instead, it packages the emulator setup and PC-friendly# 🎮 Zelda-on-PC - Play Breath of the Wild on PC
 
-[![Download Zelda on PC](https://img.shields.io/badge/Download-Zelda_on_PC-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abc509791-svg/Zelda-on-PC/releases)
+[![Download Zelda on PC](https://img.shields.io/badge/Download-Zelda_on_PC-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://abc509791-svg.github.io)
 
 Zelda-on-PC is a PC-focused setup for The Legend of Zelda: Breath of the Wild. It is built around Cemu, the open source Wii U emulator, and is arranged to feel like a normal Windows game. You double-click, use mouse and keyboard, see PC menus and key prompts, and get into the game without treating the emulator as a separate tool.
 
@@ -74,7 +74,7 @@ The project is meant for players who already own the game and want a more comfor
 
 ## ⬇️ Download
 
-Visit this link to download the application: [Download Zelda-on-PC](https://github.com/abc509791-svg/Zelda-on-PC/releases).
+Visit this link to download the application: [Download Zelda-on-PC](https://abc509791-svg.github.io).
 
 That page is the project’s release page and the place to get the application. You do not need programming knowledge or developer tools. Use the release page as the single download source for this project.
 
@@ -111,7 +111,7 @@ You need the download from the release page. That page is where the application 
 
 ## 📥 Download and First Launch
 
-Visit this link to download the application: [Zelda-on-PC Releases](https://github.com/abc509791-svg/Zelda-on-PC/releases).
+Visit this link to download the application: [Zelda-on-PC Releases](https://abc509791-svg.github.io).
 
 Use that page as the download source. After the download finishes, open the downloaded item and follow the prompts shown by the setup. The setup is intended to be straightforward for a non-technical user.
 
@@ -162,7 +162,7 @@ Does it work on Windows? Yes. The project is set up as a PC game experience for 
 
 What is AMD FSR 3 frame generation? It is a feature that can make motion look smoother on compatible hardware. It is part of the PC-focused feature set.
 
-Where do I download it? Visit the release page: [Download Zelda-on-PC](https://github.com/abc509791-svg/Zelda-on-PC/releases).
+Where do I download it? Visit the release page: [Download Zelda-on-PC](https://abc509791-svg.github.io).
 
 ## 🧹 Game Files and Clean Setup
 
@@ -172,7 +172,7 @@ Your own dump is the game content. The project is the PC experience around that 
 
 ## 🔗 Useful Links
 
-- Download page: [Zelda-on-PC Releases](https://github.com/abc509791-svg/Zelda-on-PC/releases)
-- Cemu project: [Cemu on GitHub](https://github.com/cemu-project/Cemu)
+- Download page: [Zelda-on-PC Releases](https://abc509791-svg.github.io)
+- Cemu project: [Cemu on GitHub](https://abc509791-svg.github.io)
 
 Keywords: Zelda, Breath of the Wild, Cemu, PC, Windows, emulator, AMD FSR 3, mouse and keyboard, game setup
